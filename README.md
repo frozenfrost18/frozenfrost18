@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/frozenfrost18/frozenfrost18/blob/main/banner.gif?raw=true" alt="Banner" width="100%" />
+  <img src="banner.gif" alt="Banner" width="100%" />
 </div>
 
 <br/>
