@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/frozenfrost18/frozenfrost18/main/banner.gif" alt="Banner" width="100%" />
+  <img src="https://github.com/frozenfrost18/frozenfrost18/blob/main/banner.gif?raw=true" alt="Banner" width="100%" />
 </div>
 
 <br/>
@@ -55,14 +55,6 @@
   &nbsp;
   <a href="mailto:[ТВОЙ_EMAIL]">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  &nbsp;
-  <a href="[ССЫЛКА_НА_LINKEDIN]">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="[ССЫЛКА_НА_INSTAGRAM]">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
 
@@ -127,11 +119,11 @@
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=frozenfrost18&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff" alt="GitHub Streak"/>
-
-<br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=frozenfrost18&theme=tokyo-night&bg_color=0d1117&color=00d4ff&line=00d4ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%"/>
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=frozenfrost18&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff" alt="GitHub Streak"/>
 
 </div>
 
