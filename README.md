@@ -6,10 +6,10 @@
 
 <div align="center">
 
-# Иван
+# Ivan
 
-### [НАПИШИ СВОЙ ТЕГЛАЙН]
-#### [НАПИШИ КОРОТКОЕ ОПИСАНИЕ / ИНТЕРЕСЫ]
+### [YOUR TAGLINE]
+#### [SHORT DESCRIPTION / INTERESTS]
 
 </div>
 
@@ -17,60 +17,58 @@
 
 ---
 
-### 👋 Привет, я **Иван**
+### 👋 Hi, I'm **Ivan**
 
-📍 **Местоположение:** [ГОРОД, СТРАНА]  
-🎓 **Образование:** [ГДЕ УЧИШЬСЯ / ЧТО ЗАКОНЧИЛ]  
-💡 **Интересы:** [ТВОИ ИНТЕРЕСЫ]
+📍 **Location:** [CITY, COUNTRY]  
+🎓 **Education:** [YOUR EDUCATION]  
+💡 **Interests:** [YOUR INTERESTS]
 
 <br/>
 
-**Коротко о себе:**  
-[НАПИШИ 2-4 ПРЕДЛОЖЕНИЯ О СЕБЕ]
+**About me:**  
+[WRITE 2-4 SENTENCES ABOUT YOURSELF]
 
-**Мои цели:**  
-[НАПИШИ СВОИ ЦЕЛИ]
-
----
-
-## 🧠 Обо мне
-
-- **Кто я:** [КТО ТЫ]
-- **Сейчас изучаю:** [ЧТО СЕЙЧАС УЧИШЬ]
-- **Интересы:** [ИНТЕРЕСЫ]
-- **Образование:** [ОБРАЗОВАНИЕ]
-- **Амбиции:** [ТВОИ АМБИЦИИ]
-- **Что меня мотивирует:** [ЧТО МОТИВИРУЕТ]
+**Goals:**  
+[YOUR GOALS]
 
 ---
 
-## 🌐 Связаться со мной
+## 🧠 About Me
+
+- **Who I am:** [WHO YOU ARE]
+- **Currently learning:** [WHAT YOU ARE LEARNING]
+- **Interests:** [YOUR INTERESTS]
+- **Education:** [YOUR EDUCATION]
+- **Ambitions:** [YOUR AMBITIONS]
+- **What motivates me:** [WHAT MOTIVATES YOU]
+
+---
+
+## 🌐 Connect with Me
 
 <p align="center">
-  <a href="[ССЫЛКА_НА_TELEGRAM]">
+  <a href="[YOUR_TELEGRAM_LINK]">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
   &nbsp;
-  <a href="mailto:[ТВОЙ_EMAIL]">
+  <a href="mailto:[YOUR_EMAIL]">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
 ---
 
-## 🛠️ Технологии и инструменты
+## 🛠️ Tech Stack
 
-> Удали ненужные иконки и добавь свои
-
-### Языки программирования
+### Languages
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python"/>
 </p>
 
-### Инструменты
+### Tools
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub"/>
@@ -79,26 +77,18 @@
 
 ---
 
-## 🚀 Мои проекты
-
-> Когда появятся проекты — заполни этот раздел
+## 🚀 Projects
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <h3>[НАЗВАНИЕ ПРОЕКТА 1]</h3>
-      <p>[Краткое описание]</p>
-      <p><b>Технологии:</b> [Технологии]</p>
+    <td width="100%" align="center">
+      <h3>First Project</h3>
+      <p>A multi-page website built with HTML, CSS and JavaScript. Includes several project pages and a contact section.</p>
+      <p><b>Tech:</b> HTML, CSS, JavaScript</p>
       <p>
-        <a href="[ССЫЛКА_НА_GITHUB]"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/></a>
-      </p>
-    </td>
-    <td width="50%" align="center">
-      <h3>[НАЗВАНИЕ ПРОЕКТА 2]</h3>
-      <p>[Краткое описание]</p>
-      <p><b>Технологии:</b> [Технологии]</p>
-      <p>
-        <a href="[ССЫЛКА_НА_GITHUB]"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/></a>
+        <a href="https://github.com/frozenfrost18/First-project">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
+        </a>
       </p>
     </td>
   </tr>
@@ -106,15 +96,18 @@
 
 ---
 
-## 📊 GitHub Статистика
+## 📊 GitHub Stats
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=frozenfrost18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9" height="170" alt="GitHub Stats"/>
 &nbsp;
 <img src="https://streak-stats.demolab.com?user=frozenfrost18&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff" alt="GitHub Streak"/>
+
 <br/><br/>
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=frozenfrost18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9" height="170" alt="Top Languages"/>
+
 </div>
 
 ---
@@ -127,12 +120,12 @@
 
 ---
 
-## 🎯 Сейчас работаю над
+## 🎯 Currently Working On
 
-- 📚 **Изучаю:** [ЧТО ИЗУЧАЕШЬ]
-- 🛠️ **Проекты:** [КАКИЕ ПРОЕКТЫ ДЕЛАЕШЬ]
-- 🌱 **Личное развитие:** [ЛИЧНЫЕ ЦЕЛИ]
-- 🚀 **Карьерные цели:** [КАРЬЕРНЫЕ ЦЕЛИ]
+- 📚 **Learning:** [WHAT YOU ARE LEARNING]
+- 🛠️ **Projects:** [PROJECTS YOU ARE BUILDING]
+- 🌱 **Personal growth:** [PERSONAL GOALS]
+- 🚀 **Career goals:** [CAREER GOALS]
 
 ---
 
@@ -144,9 +137,5 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=frozenfrost18&style=flat-square&color=00d4ff" alt="Profile views"/>
-
-<br/><br/>
-
-**Спасибо, что заглянул на мой профиль!**
 
 </div>
