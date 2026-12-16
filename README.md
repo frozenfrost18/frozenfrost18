@@ -78,6 +78,7 @@
       </p>
     </td>
     <td width="50%" align="center" valign="top">
+      <h3>Second Project</h3>
       <h3>NEXUS — Project Management Platform</h3>
       <p>A modern full-featured project management SaaS inspired by Linear and Notion. Includes Dashboard, Kanban board with drag-and-drop, Tasks, Projects, Team, Calendar, Analytics and Settings.</p>
       <p><b>Tech:</b> React, TypeScript, Vite, Tailwind CSS, Recharts, @dnd-kit</p>
