@@ -44,24 +44,6 @@
 
 ---
 
-## 🌐 Connect with Me
-
-<p align="center">
-  <a href="[YOUR_TELEGRAM_LINK]">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
-  </a>
-  &nbsp;
-  <a href="mailto:[YOUR_EMAIL]">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  &nbsp;
-  <a href="[ТВОЯ_ССЫЛКА_НА_ДИСКОРД]">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-  </a>
-</p>
-
----
-
 ## 🛠️ Tech Stack
 
 ### Languages
@@ -85,12 +67,22 @@
 
 <table>
   <tr>
-    <td width="100%" align="center">
+    <td width="50%" align="center" valign="top">
       <h3>First Project</h3>
       <p>A multi-page website built with HTML, CSS and JavaScript. Includes several project pages and a contact section.</p>
       <p><b>Tech:</b> HTML, CSS, JavaScript</p>
       <p>
         <a href="https://github.com/frozenfrost18/First-project">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
+        </a>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>NEXUS — Project Management Platform</h3>
+      <p>A modern full-featured project management SaaS inspired by Linear and Notion. Includes Dashboard, Kanban board with drag-and-drop, Tasks, Projects, Team, Calendar, Analytics and Settings.</p>
+      <p><b>Tech:</b> React, TypeScript, Vite, Tailwind CSS, Recharts, @dnd-kit</p>
+      <p>
+        <a href="https://github.com/frozenfrost18/nexus">
           <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
         </a>
       </p>
