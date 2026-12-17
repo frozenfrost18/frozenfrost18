@@ -13,7 +13,7 @@
 
 ---
 
-<h2 align="center">👋 About me</h2>
+<h2 align="center"><em>👋 About me</em></h2>
 
 <img src="https://media.giphy.com/media/L1R1EAAbYkUq8/giphy.gif" width="220" align="right" style="margin-left: 20px;" />
 
@@ -36,7 +36,7 @@
 
 ---
 
-<h2 align="center">🛠️ Technologies</h2>
+<h2 align="center"><em>🛠️ Technologies</em></h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" />
@@ -56,13 +56,13 @@
 
 ---
 
-## 🚀 Projects
+<h2 align="center"><em>🚀 Projects</em></h2>
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/frozenfrost18/First-project">
-        <img src="https://opengraph.githubassets.com/1/frozenfrost18/First-project" width="100%" alt="First Project"/>
+        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=320&fit=crop" width="100%" alt="First Project" style="border-radius: 8px;"/>
       </a>
       <h3>First Project</h3>
       <p>A multi-page website built with HTML, CSS and JavaScript. Includes several project pages and a contact section.</p>
@@ -75,7 +75,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/frozenfrost18/nexus">
-        <img src="https://opengraph.githubassets.com/1/frozenfrost18/nexus" width="100%" alt="NEXUS"/>
+        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=320&fit=crop" width="100%" alt="NEXUS" style="border-radius: 8px;"/>
       </a>
       <h3>NEXUS — Project Management Platform</h3>
       <p>A modern full-featured project management SaaS inspired by Linear and Notion. Includes Dashboard, Kanban board with drag-and-drop, Tasks, Projects, Team, Calendar, Analytics and Settings.</p>
@@ -93,7 +93,7 @@
 
 ---
 
-## 📊 Statistics
+<h2 align="center"><em>📊 Statistics</em></h2>
 
 <div align="center">
 
@@ -117,10 +117,10 @@
 
 ---
 
-## 🏆 GitHub Trophies
+<h2 align="center"><em>🏆 GitHub Trophies</em></h2>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=frozenfrost18&theme=darkhub&no-frame=true&no-bg=false&margin-w=4&column=6" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy-fork-two.vercel.app/?username=frozenfrost18&theme=darkhub&no-frame=true&no-bg=false&margin-w=4&column=6" alt="GitHub Trophies"/>
 </div>
 
 <br/>
