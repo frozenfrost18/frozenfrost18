@@ -61,6 +61,9 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
+      <a href="https://github.com/frozenfrost18/First-project">
+        <img src="https://opengraph.githubassets.com/1/frozenfrost18/First-project" width="100%" alt="First Project"/>
+      </a>
       <h3>First Project</h3>
       <p>A multi-page website built with HTML, CSS and JavaScript. Includes several project pages and a contact section.</p>
       <p><b>Tech:</b> HTML, CSS, JavaScript</p>
@@ -71,6 +74,9 @@
       </p>
     </td>
     <td width="50%" align="center" valign="top">
+      <a href="https://github.com/frozenfrost18/nexus">
+        <img src="https://opengraph.githubassets.com/1/frozenfrost18/nexus" width="100%" alt="NEXUS"/>
+      </a>
       <h3>NEXUS — Project Management Platform</h3>
       <p>A modern full-featured project management SaaS inspired by Linear and Notion. Includes Dashboard, Kanban board with drag-and-drop, Tasks, Projects, Team, Calendar, Analytics and Settings.</p>
       <p><b>Tech:</b> React, TypeScript, Vite, Tailwind CSS, Recharts, @dnd-kit</p>
@@ -104,7 +110,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=frozenfrost18&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=frozenfrost18&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
 </div>
 
 <br/>
