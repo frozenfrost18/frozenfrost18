@@ -5,61 +5,54 @@
 <br/>
 
 <div align="center">
-
-# Ivan
-
-### [YOUR TAGLINE]
-#### [SHORT DESCRIPTION / INTERESTS]
-
+  <h1>Ivan</h1>
+  <h3>Frontend Developer | Building cool things with code</h3>
 </div>
 
 <br/>
 
 ---
 
-### 👋 Hi, I'm **Ivan**
+<h2 align="center">👋 About me</h2>
 
-📍 **Location:** [CITY, COUNTRY]  
-🎓 **Education:** [YOUR EDUCATION]  
-💡 **Interests:** [YOUR INTERESTS]
+<img src="https://media.giphy.com/media/L1R1EAAbYkUq8/giphy.gif" width="220" align="right" style="margin-left: 20px;" />
+
+<p>
+  Hello There! <em><b>I'm Ivan</b></em>, a developer who loves creating modern and beautiful web applications. 
+  I enjoy learning new technologies and turning ideas into real projects. 
+  Right now I'm focused on improving my skills in React, TypeScript and building full-featured interfaces.
+</p>
 
 <br/>
 
-**About me:**  
-[WRITE 2-4 SENTENCES ABOUT YOURSELF]
+<p align="center">
+  🎓 <em><b>Passionate about Frontend Development</b></em><br/>
+  💻 <em><b>Building projects with React & TypeScript</b></em><br/>
+  🚀 <em><b>Always learning and improving</b></em><br/>
+  🌱 <em><b>Open to new challenges and collaborations</b></em>
+</p>
 
-**Goals:**  
-[YOUR GOALS]
+<br/>
 
 ---
 
-## 🧠 About Me
+<h2 align="center">🛠️ Technologies</h2>
 
-- **Who I am:** [WHO YOU ARE]
-- **Currently learning:** [WHAT YOU ARE LEARNING]
-- **Interests:** [YOUR INTERESTS]
-- **Education:** [YOUR EDUCATION]
-- **Ambitions:** [YOUR AMBITIONS]
-- **What motivates me:** [WHAT MOTIVATES YOU]
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
 </p>
 
-### Tools
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code"/>
-</p>
+<br/>
 
 ---
 
@@ -78,7 +71,6 @@
       </p>
     </td>
     <td width="50%" align="center" valign="top">
-      <h3>Second Project</h3>
       <h3>NEXUS — Project Management Platform</h3>
       <p>A modern full-featured project management SaaS inspired by Linear and Notion. Includes Dashboard, Kanban board with drag-and-drop, Tasks, Projects, Team, Calendar, Analytics and Settings.</p>
       <p><b>Tech:</b> React, TypeScript, Vite, Tailwind CSS, Recharts, @dnd-kit</p>
@@ -91,38 +83,41 @@
   </tr>
 </table>
 
+<br/>
+
 ---
 
-## 📊 GitHub Stats
+## 📊 Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=frozenfrost18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9" height="170" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=frozenfrost18&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=ffffff&icon_color=ffffff&text_color=ffffff" height="170" alt="GitHub Stats"/>
 &nbsp;
-<img src="https://streak-stats.demolab.com?user=frozenfrost18&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=frozenfrost18&theme=dark&hide_border=true&background=000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=frozenfrost18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9" height="170" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=frozenfrost18&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=ffffff" height="170" alt="Top Languages"/>
 
 </div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=frozenfrost18&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
+</div>
+
+<br/>
 
 ---
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=frozenfrost18&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&column=6" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=frozenfrost18&theme=darkhub&no-frame=true&no-bg=false&margin-w=4&column=6" alt="GitHub Trophies"/>
 </div>
 
----
-
-## 🎯 Currently Working On
-
-- 📚 **Learning:** [WHAT YOU ARE LEARNING]
-- 🛠️ **Projects:** [PROJECTS YOU ARE BUILDING]
-- 🌱 **Personal growth:** [PERSONAL GOALS]
-- 🚀 **Career goals:** [CAREER GOALS]
+<br/>
 
 ---
 
@@ -133,6 +128,6 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=frozenfrost18&style=flat-square&color=00d4ff" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=frozenfrost18&style=flat-square&color=ffffff" alt="Profile views"/>
 
 </div>
