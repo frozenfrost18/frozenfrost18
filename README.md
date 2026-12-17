@@ -120,7 +120,7 @@
 <h2 align="center"><em>🏆 GitHub Trophies</em></h2>
 
 <div align="center">
-  <img src="https://github-profile-trophy-fork-two.vercel.app/?username=frozenfrost18&theme=darkhub&no-frame=true&no-bg=false&margin-w=4&column=6" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=frozenfrost18&theme=darkhub&no-frame=true&no-bg=false&margin-w=4&column=6" alt="GitHub Trophies"/>
 </div>
 
 <br/>
