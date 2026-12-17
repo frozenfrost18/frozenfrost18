@@ -62,7 +62,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/frozenfrost18/First-project">
-        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=320&fit=crop" width="100%" alt="First Project" style="border-radius: 8px;"/>
+        <img src="./assets/project1.jpg" width="100%" alt="First Project" style="border-radius: 10px;"/>
       </a>
       <h3>First Project</h3>
       <p>A multi-page website built with HTML, CSS and JavaScript. Includes several project pages and a contact section.</p>
@@ -74,14 +74,14 @@
       </p>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/frozenfrost18/nexus">
-        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=320&fit=crop" width="100%" alt="NEXUS" style="border-radius: 8px;"/>
+      <a href="https://github.com/frozenfrost18/Second-project">
+        <img src="./assets/project2.jpg" width="100%" alt="Second Project" style="border-radius: 10px;"/>
       </a>
-      <h3>NEXUS — Project Management Platform</h3>
+      <h3>Second Project</h3>
       <p>A modern full-featured project management SaaS inspired by Linear and Notion. Includes Dashboard, Kanban board with drag-and-drop, Tasks, Projects, Team, Calendar, Analytics and Settings.</p>
       <p><b>Tech:</b> React, TypeScript, Vite, Tailwind CSS, Recharts, @dnd-kit</p>
       <p>
-        <a href="https://github.com/frozenfrost18/nexus">
+        <a href="https://github.com/frozenfrost18/Second-project">
           <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
         </a>
       </p>
@@ -134,6 +134,6 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=frozenfrost18&style=flat-square&color=ffffff" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=frozenfrost18&style=flat-square&color=0d1117" alt="Profile views"/>
 
 </div>
